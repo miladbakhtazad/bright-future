@@ -1,0 +1,21 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  font-size: 10px;
+}
+body {
+  height: 100vh;
+  padding: 5%;
+}
+.container {
+    gap: 20px;
+}
+.image {
+width: 100%;
+}
+.button {
+    background-color: #f15e50;
+}
